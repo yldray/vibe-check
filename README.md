@@ -195,6 +195,8 @@ Some checks were inspired by the rule categories of [open-code-review](https://g
 
 Some accessibility, layout and mobile checks were inspired by the audit rules of [impeccable](https://github.com/pbakaus/impeccable) (Apache-2.0). Ideas only; no text was copied.
 
+Some App Store, Google Play and store-law checks were found by comparing with the rule list of [app-store-compliance](https://github.com/mjmirza/app-store-compliance) (OpenRoots Agent License 2.3). Each one was checked against Apple's, Google's or the regulator's own page and written from scratch. Ideas only; no text or data was copied.
+
 ## 📄 License
 
 MIT
