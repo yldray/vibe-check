@@ -77,7 +77,7 @@ Or locally: `npx @yldray/vibe-check scan`. It prints file names and check IDs, n
 
 ## 🇹🇷 Turkey compliance
 
-Shipping to users in Turkey? Say **"Türkiye uyum kontrolü"** (or "vibe check TR") and the agent checks only the Turkish legal rules that AI-built apps usually miss: subscription renewal terms at checkout, opt-out in marketing e-mails and SMS, the operator's legal name and address on the site, reporting and removing user content, a KVKK privacy notice on every form, and hashed passwords. The full audit runs them too when it detects a Turkish app. The checks and their sources are in [`00-universal/legal-turkey.md`](00-universal/legal-turkey.md). Not legal advice.
+Shipping to users in Turkey? Say **"Türkiye uyum kontrolü"** (or "vibe check TR") and the agent checks only the Turkish legal rules that AI-built apps usually miss: subscription renewal terms at checkout, opt-out in marketing e-mails and SMS, the operator's legal name and address on the site, reporting and removing user content, a KVKK privacy notice on every form, hashed passwords, cookie consent, data sent abroad, İYS consent checks, distance-sales documents and the 14-day withdrawal right, tax-inclusive prices, traffic log retention and ETBİS registration. The full audit runs them too when it detects a Turkish app. The checks and their sources are in [`00-universal/legal-turkey.md`](00-universal/legal-turkey.md). Not legal advice.
 
 ## 🏅 Show it
 
