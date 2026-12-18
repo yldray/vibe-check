@@ -75,6 +75,10 @@ jobs:
 
 Or locally: `npx @yldray/vibe-check scan`. It prints file names and check IDs, never secret values, and exits 1 on a `FAIL`. The full audit (auth, payments, store rules, each stack's chronic bugs) still needs your agent: "Run vibe check".
 
+## 🇹🇷 Turkey compliance
+
+Shipping to users in Turkey? Say **"Türkiye uyum kontrolü"** (or "vibe check TR") and the agent checks only the Turkish legal rules that AI-built apps usually miss: subscription renewal terms at checkout, opt-out in marketing e-mails and SMS, the operator's legal name and address on the site, reporting and removing user content, a KVKK privacy notice on every form, and hashed passwords. The full audit runs them too when it detects a Turkish app. The checks and their sources are in [`00-universal/legal-turkey.md`](00-universal/legal-turkey.md). Not legal advice.
+
 ## 🏅 Show it
 
 When the verdict is 🟢 READY, the agent offers a badge for your README:
@@ -123,7 +127,7 @@ Everything here is plain Markdown you can read. The whole agent behavior is one 
 
 | Folder | What you get |
 |---|---|
-| [`00-universal`](00-universal/) | Checks for every project: security, auth flows, payments, invoices & accounting, LLM features, chat flows and coding agents, cloud & infra, jobs & deploys, env, performance, a11y, privacy, QA / UX, AI pitfalls |
+| [`00-universal`](00-universal/) | Checks for every project: security, auth flows, payments, invoices & accounting, LLM features, chat flows and coding agents, cloud & infra, jobs & deploys, env, performance, a11y, privacy, Turkish law (KVKK, 5651, 6563, 6502), QA / UX, AI pitfalls |
 | [`01-frontend`](01-frontend/) | React, Angular, Vue, vanilla JS |
 | [`02-backend`](02-backend/) | .NET, Java Spring, Node, Python, Supabase, Firebase |
 | [`03-mobile`](03-mobile/) | Android, iOS, React Native / Expo, Flutter |
