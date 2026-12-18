@@ -77,7 +77,9 @@ Or locally: `npx @yldray/vibe-check scan`. It prints file names and check IDs, n
 
 ## 🇹🇷 Turkey compliance
 
-Shipping to users in Turkey? Say **"Türkiye uyum kontrolü"** (or "vibe check TR") and the agent checks only the Turkish legal rules that AI-built apps usually miss: subscription renewal terms at checkout, opt-out in marketing e-mails and SMS, the operator's legal name and address on the site, reporting and removing user content, a KVKK privacy notice on every form, hashed passwords, cookie consent, data sent abroad, İYS consent checks, distance-sales documents and the 14-day withdrawal right, tax-inclusive prices, traffic log retention and ETBİS registration. The full audit runs them too when it detects a Turkish app. The checks and their sources are in [`00-universal/legal-turkey.md`](00-universal/legal-turkey.md). Not legal advice.
+Shipping to users in Turkey? Say **"Türkiye uyum kontrolü"** (or "vibe check TR") and the agent checks only the Turkish legal rules that AI-built apps usually miss: subscription renewal terms at checkout, opt-out in marketing e-mails and SMS, the operator's legal name and address on the site, reporting and removing user content, a KVKK privacy notice on every form, hashed passwords, cookie consent, data sent abroad, İYS consent checks, distance-sales documents and the 14-day withdrawal right, tax-inclusive prices, traffic log retention, ETBİS registration, the KVKK request channel, consent kept apart from the privacy notice, cancelling a subscription as easily as starting it, and a 72-hour breach plan.
+
+Shipping to the app stores or to the EU? Say **"store check"** (or "mağaza ve global kontrol") for [in-app account deletion, store privacy labels that match your SDKs, and the GDPR basics](00-universal/store-and-global.md). The full audit runs them too when it detects a Turkish app. The checks and their sources are in [`00-universal/legal-turkey.md`](00-universal/legal-turkey.md). Not legal advice.
 
 ## 🏅 Show it
 
@@ -127,7 +129,7 @@ Everything here is plain Markdown you can read. The whole agent behavior is one 
 
 | Folder | What you get |
 |---|---|
-| [`00-universal`](00-universal/) | Checks for every project: security, auth flows, payments, invoices & accounting, LLM features, chat flows and coding agents, cloud & infra, jobs & deploys, env, performance, a11y, privacy, Turkish law (KVKK, 5651, 6563, 6502), QA / UX, AI pitfalls |
+| [`00-universal`](00-universal/) | Checks for every project: security, auth flows, payments, invoices & accounting, LLM features, chat flows and coding agents, cloud & infra, jobs & deploys, env, performance, a11y, privacy, Turkish law (KVKK, 5651, 6563, 6502, İYS, ETBİS), app store privacy and GDPR, QA / UX, AI pitfalls |
 | [`01-frontend`](01-frontend/) | React, Angular, Vue, vanilla JS |
 | [`02-backend`](02-backend/) | .NET, Java Spring, Node, Python, Supabase, Firebase |
 | [`03-mobile`](03-mobile/) | Android, iOS, React Native / Expo, Flutter |

@@ -20,6 +20,7 @@ SECTIONS = [
     ("00-universal/invoices-accounting.md", "If the app handles invoices or accounting exports"),
     ("00-universal/cloud-infra.md", "If the repo has cloud or deploy config"),
     ("00-universal/legal-turkey.md", "If the app targets users in Turkey"),
+    ("00-universal/store-and-global.md", "If the app is mobile or offered in the EU"),
     ("01-frontend/_common", "Frontend (any)"),
     ("01-frontend/react", "React / Next.js"),
     ("01-frontend/angular", "Angular"),
