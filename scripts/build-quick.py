@@ -32,6 +32,7 @@ SECTIONS = [
     ("02-backend/supabase", "Supabase"),
     ("02-backend/firebase", "Firebase"),
     ("03-mobile/_common", "Mobile (any)"),
+    ("03-mobile/games.md", "If the app is a game"),
     ("03-mobile/android-native", "Android (Kotlin)"),
     ("03-mobile/ios-native", "iOS (Swift)"),
     ("03-mobile/react-native-expo", "React Native / Expo"),

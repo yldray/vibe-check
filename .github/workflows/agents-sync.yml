@@ -16,3 +16,4 @@ jobs:
       - uses: actions/checkout@v5
       - run: sh scripts/sync-agents.sh --check
       - run: python3 scripts/build-quick.py --check
+      - run: python3 scripts/check-names.py

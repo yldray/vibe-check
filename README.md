@@ -126,7 +126,7 @@ Everything here is plain Markdown you can read. The whole agent behavior is one 
 | [`00-universal`](00-universal/) | Checks for every project: security, auth flows, payments, invoices & accounting, LLM features, chat flows and coding agents, cloud & infra, jobs & deploys, env, performance, a11y, privacy, QA / UX, AI pitfalls |
 | [`01-frontend`](01-frontend/) | React, Angular, Vue, vanilla JS |
 | [`02-backend`](02-backend/) | .NET, Java Spring, Node, Python, Supabase, Firebase |
-| [`03-mobile`](03-mobile/) | Android, iOS, React Native / Expo, Flutter |
+| [`03-mobile`](03-mobile/) | Android, iOS, React Native / Expo, Flutter; mobile games |
 | [`04-release`](04-release/) | Google Play, App Store, web deploy and Windows server / IIS rules |
 | [`05-payments`](05-payments/) | Payment providers: PayTR, iyzico, Stripe |
 | [`06-database`](06-database/) | Any database: reconnects after a drop, startup order, retries, pools, timeouts, health probes, data-fix scripts; SQLite |
@@ -149,6 +149,7 @@ Every stack folder has the same 4 files:
 | React · Angular · Vue · Plain JS | ✅ Complete |
 | Node · .NET · Java · Python · Supabase · Firebase | ✅ Complete |
 | Expo · Android · iOS · Flutter | ✅ Complete |
+| Mobile games | 🌱 Seeded |
 | Payments: PayTR · iyzico · Stripe | ✅ Complete |
 | Database: common checks · SQLite | 🌱 Seeded |
 | Release: Windows server / IIS | 🌱 Seeded |
@@ -184,7 +185,7 @@ Seen an AI break the same thing twice? That's a test case, and every real bug he
    **Pass:** What good looks like.
    **Fix:** The shortest correct fix.
    ```
-5. **Describe the pattern, not the project.** This repo is public: no names, paths or report excerpts from private or client projects, and no hint of where a check came from.
+5. **Tests only, never a project.** No app, game, studio or company names or links, yours included, and no hint of where a check came from. Write "Games made with Godot: …", not "In my game …". CI rejects project links.
 6. **Open a PR** and tick the checklist. If you changed `agents/CLAUDE.md`, run `sh scripts/sync-agents.sh` first (it also rebuilds the plugin skill); CI checks it.
 
 Full rules, including how to add a new stack: [CONTRIBUTING.md](CONTRIBUTING.md).
@@ -196,6 +197,8 @@ Some checks were inspired by the rule categories of [open-code-review](https://g
 Some accessibility, layout and mobile checks were inspired by the audit rules of [impeccable](https://github.com/pbakaus/impeccable) (Apache-2.0). Ideas only; no text was copied.
 
 Some App Store, Google Play and store-law checks were found by comparing with the rule list of [app-store-compliance](https://github.com/mjmirza/app-store-compliance) (OpenRoots Agent License 2.3). Each one was checked against Apple's, Google's or the regulator's own page and written from scratch. Ideas only; no text or data was copied.
+
+Some mobile game checks were inspired by the public QA lists of [QAwerk](https://qawerk.com/blog/mobile-game-testing-detailed-qa-checklist/) and [DEV Community](https://dev.to/konst_/mobile-game-testing-essential-test-cases-to-ship-it-smooth-802). Ideas only; no text was copied.
 
 ## 📄 License
 

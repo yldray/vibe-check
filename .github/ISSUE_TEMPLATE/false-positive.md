@@ -5,7 +5,7 @@ title: "[false positive] "
 labels: false-positive
 ---
 
-<!-- This repo is public. Describe the pattern, not the project: no names, paths, report excerpts or secrets from private or client projects. -->
+<!-- This repo is public. Tests only, never a project: no app, game, studio or company name or link (yours included), no paths, report excerpts or secrets. Name the technology instead, e.g. "Games made with Godot: …". -->
 
 **Check ID:** (e.g. SEC-005)
 **Stack:**
