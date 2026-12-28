@@ -177,6 +177,13 @@ Only if the app takes payments. Webhook signatures and idempotency are in `BE-00
 **Pass:** Refused everywhere with a clear message, before any payment starts.
 **Fix:** Eligibility in one server-side service (allowed list or segment, one use per account, expiry, usage cap) called by every endpoint that accepts a code; record the redemption in the same transaction as the order. See `UNI-012`.
 
+### PAY-034 · Each cancel button decides on its own
+**Severity:** P1
+**Why it breaks:** One subscription can be cancelled from the website, the mobile app and an admin panel, and AI writes the cancel separately in each. The app decides from the device: every cancel opens the App Store / Google Play subscriptions page, so a user who pays by card on the web finds nothing to cancel there and keeps being charged. The website cancels only the newest subscription row and answers "already cancelled" while an older open row is still billed; the admin panel closes only the row it was opened from. A cancel that never reaches the server leaves no trace, so support can't see the user tried.
+**How to test:** Prepare test accounts that pay by card only, by store only, by both, and one with an older open card row under a newer cancelled one. Press cancel in the app, on the website and in the admin panel for each. Then list every subscription row of the account and the next scheduled charge.
+**Pass:** Every channel calls one server-side cancel. It closes every open subscription you bill and, for a store subscription, answers "cancel it in the App Store / Google Play" with a link to that store's page; every channel shows that answer. No client picks the cancel path from the platform alone.
+**Fix:** One server function, cancel(user, reason), behind every cancel endpoint; it reads all of the user's subscriptions and returns cancelled-until-date, cancel-in-store-X or an error. Clients only show the answer. Log refused cancels too. See `PAY-005`, `PAY-019`.
+
 ## Before launch
 
 - [ ] `PAY-007` **P0** Test and live keys (and webhook secrets) are separate per environment; production uses live keys, nothing else does (see `ENV-003`)

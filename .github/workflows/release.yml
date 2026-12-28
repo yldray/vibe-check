@@ -36,6 +36,9 @@ jobs:
       - name: Check quick/p0.md is up to date
         run: python3 scripts/build-quick.py --check
 
+      - name: Check that no project is named or linked
+        run: python3 scripts/check-names.py
+
       - name: Next version
         env:
           BUMP: ${{ inputs.bump || 'patch' }}

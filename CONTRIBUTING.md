@@ -8,6 +8,17 @@ Thanks for helping vibe coders ship safer code.
 - A **test case**: a concrete check someone can run before launch
 - A **fix** to an outdated rule (store policies change often)
 
+## What we don't accept
+
+- **Your project.** This repo holds tests, not projects. No app, game, studio, company or person names, no store pages, demo links or repo links, and no "in my game…" stories, not even your own public ones. A PR or issue that names or promotes a project is closed or edited down to the check.
+
+Write the check for the technology instead, so everyone using it can run it:
+
+| ❌ Not accepted | ✅ Accepted |
+|---|---|
+| "In my game *<name>*, the save broke after an update" | "Games made with Godot: a save written by the previous version still loads after an update" |
+| "We hit this in *<company>*'s app, see *<link>*" | "Expo apps: …" with steps anyone can follow |
+
 ## Rules
 
 1. Use the format in [`templates/test-case-template.md`](templates/test-case-template.md).
@@ -18,7 +29,11 @@ Thanks for helping vibe coders ship safer code.
 6. Agent files: edit only `agents/CLAUDE.md`, then run `sh scripts/sync-agents.sh`. It copies the file to `AGENTS.md` and `.cursorrules` and builds the plugin skill `skills/vibe-check/SKILL.md`. CI rejects PRs where they differ.
    Added or changed a P0? Run `python3 scripts/build-quick.py` to rebuild `quick/p0.md`, and add it to `quick/manual.txt` if it needs a device, a store console or production. CI checks both.
 7. **Update the README in the same change** when you add a folder or stack, move a stack's Coverage status, or change install steps or features.
-8. **Describe the pattern, not the project.** This repo is public. In issues, PRs, commits and test cases, never include names, URLs, file paths, issue numbers, report excerpts or secrets from private or client projects, even masked. "A Next.js app that puts a private key in `NEXT_PUBLIC_`" is fine; the app's name is not. Don't say where a check came from either ("from a client audit", "from a streaming app's rebuild", "from real sessions"): titles and commit messages name the checks, not the source.
+8. **Tests only, never a project.** This repo is public. In issues, PRs, commits and test cases, never include names, URLs, file paths, issue numbers, report excerpts or secrets from any project, yours included, public or private, even masked. Name the engine, framework, platform or provider the check applies to (Godot, Unity, Expo, Stripe) and link only official documentation. `python3 scripts/check-names.py` looks for project links and "my game" phrases, and CI rejects PRs where it fails; reviewers check plain names by eye. "A Next.js app that puts a private key in `NEXT_PUBLIC_`" is fine; the app's name is not. Don't say where a check came from either ("from a client audit", "from a streaming app's rebuild", "from real sessions"): titles and commit messages name the checks, not the source.
+
+## Adding a game-engine check
+
+Checks for every game go in the P0 / P1 / P2 lists of `03-mobile/games.md`. A check that only one engine needs goes in the same list and starts with the engine: "**Godot:** …", "**Unity:** …". Use the next free `GAME-` ID.
 
 ## Adding a new stack
 

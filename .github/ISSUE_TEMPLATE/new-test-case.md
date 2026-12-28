@@ -5,7 +5,7 @@ title: "[new check] "
 labels: new-test-case
 ---
 
-<!-- This repo is public. Describe the pattern, not the project: no names, paths, report excerpts or secrets from private or client projects. -->
+<!-- This repo is public. Tests only, never a project: no app, game, studio or company name or link (yours included), no paths, report excerpts or secrets. Name the technology instead, e.g. "Games made with Godot: …". -->
 
 **Stack:** (e.g. React, .NET, Expo)
 **Title:**
