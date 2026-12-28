@@ -75,6 +75,19 @@ jobs:
 
 Or locally: `npx @yldray/vibe-check scan`. It prints file names and check IDs, never secret values, and exits 1 on a `FAIL`. The full audit (auth, payments, store rules, each stack's chronic bugs) still needs your agent: "Run vibe check".
 
+## 🇹🇷 Turkey compliance
+
+Shipping to users in Turkey? Say **"Türkiye uyum kontrolü"** (or "vibe check TR") and the agent runs only the 36 Turkish legal checks that AI-built apps usually miss:
+
+- **Personal data:** a KVKK privacy notice on every form, consent kept apart from it, hashed passwords, cookie consent, data sent abroad, the KVKK request channel, VERBİS registration, SMS codes that don't double as consent, and a 72-hour breach plan.
+- **User content:** reporting and removing content, traffic log retention, and the under-15 rules in force since November 2026.
+- **Selling:** the seller's legal details and transaction guide on the home page, ETBİS registration, pre-contract information, the summary right before the pay button, tax-inclusive prices, no unapproved extras, the 14-day withdrawal and refund flow, invoices and record keeping.
+- **Subscriptions:** no silent renewal of fixed-term plans, and cancelling as easy as starting.
+- **Messages, prices and ads:** opt-out and İYS consent checks, true discount prices, verified reviews, ranking criteria, targeted ads, AI and partnership labels, and dark patterns.
+- **Special cases:** accessibility, game platforms and marketplaces.
+
+Shipping to the app stores or to the EU? Say **"store check"** (or "mağaza ve global kontrol") for [in-app account deletion, store privacy labels that match your SDKs, and the GDPR basics](00-universal/store-and-global.md). The full audit runs them too when it detects a Turkish app. The checks and their sources are in [`00-universal/legal-turkey.md`](00-universal/legal-turkey.md). Not legal advice.
+
 ## 🏅 Show it
 
 When the verdict is 🟢 READY, the agent offers a badge for your README:
@@ -123,7 +136,7 @@ Everything here is plain Markdown you can read. The whole agent behavior is one 
 
 | Folder | What you get |
 |---|---|
-| [`00-universal`](00-universal/) | Checks for every project: security, auth flows, payments, invoices & accounting, LLM features, chat flows and coding agents, cloud & infra, jobs & deploys, env, performance, a11y, privacy, QA / UX, AI pitfalls |
+| [`00-universal`](00-universal/) | Checks for every project: security, auth flows, payments, invoices & accounting, LLM features, chat flows and coding agents, cloud & infra, jobs & deploys, env, performance, a11y, privacy, Turkish law (KVKK, 5651, 6563, 6502, İYS, ETBİS), app store privacy and GDPR, QA / UX, AI pitfalls |
 | [`01-frontend`](01-frontend/) | React, Angular, Vue, vanilla JS |
 | [`02-backend`](02-backend/) | .NET, Java Spring, Node, Python, Supabase, Firebase |
 | [`03-mobile`](03-mobile/) | Android, iOS, React Native / Expo, Flutter; mobile games |

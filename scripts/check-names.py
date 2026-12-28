@@ -17,6 +17,7 @@ OFFICIAL = {
     "developer.apple.com", "www.apple.com", "support.google.com", "developer.android.com",
     "android-developers.googleblog.com", "eur-lex.europa.eu", "www.gesetze-im-internet.de",
     "legis.la.gov", "leginfo.legislature.ca.gov", "le.utah.gov", "capitol.texas.gov", "alaleg.gov",
+    "www.mevzuat.gov.tr", "www.resmigazete.gov.tr", "www.kvkk.gov.tr", "ticaret.gov.tr",
     "docs.godotengine.org", "docs.unity3d.com", "docs.unity.com", "docs.flutter.dev", "capacitorjs.com",
 }
 # GitHub accounts of the platforms and payment providers the checks are about.

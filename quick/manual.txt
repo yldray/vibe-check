@@ -2,6 +2,7 @@
 # console, production or a running build. Quick mode lists them without searching.
 QA-008
 QA-009
+GLB-002
 REACT-001
 REACT-009
 VUE-004
