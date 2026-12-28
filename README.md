@@ -77,7 +77,14 @@ Or locally: `npx @yldray/vibe-check scan`. It prints file names and check IDs, n
 
 ## 🇹🇷 Turkey compliance
 
-Shipping to users in Turkey? Say **"Türkiye uyum kontrolü"** (or "vibe check TR") and the agent checks only the Turkish legal rules that AI-built apps usually miss: subscription renewal terms at checkout, opt-out in marketing e-mails and SMS, the operator's legal name and address on the site, reporting and removing user content, a KVKK privacy notice on every form, hashed passwords, cookie consent, data sent abroad, İYS consent checks, distance-sales documents and the 14-day withdrawal right, tax-inclusive prices, traffic log retention, ETBİS registration, the KVKK request channel, consent kept apart from the privacy notice, cancelling a subscription as easily as starting it, and a 72-hour breach plan.
+Shipping to users in Turkey? Say **"Türkiye uyum kontrolü"** (or "vibe check TR") and the agent runs only the 36 Turkish legal checks that AI-built apps usually miss:
+
+- **Personal data:** a KVKK privacy notice on every form, consent kept apart from it, hashed passwords, cookie consent, data sent abroad, the KVKK request channel, VERBİS registration, SMS codes that don't double as consent, and a 72-hour breach plan.
+- **User content:** reporting and removing content, traffic log retention, and the under-15 rules in force since November 2026.
+- **Selling:** the seller's legal details and transaction guide on the home page, ETBİS registration, pre-contract information, the summary right before the pay button, tax-inclusive prices, no unapproved extras, the 14-day withdrawal and refund flow, invoices and record keeping.
+- **Subscriptions:** no silent renewal of fixed-term plans, and cancelling as easy as starting.
+- **Messages, prices and ads:** opt-out and İYS consent checks, true discount prices, verified reviews, ranking criteria, targeted ads, AI and partnership labels, and dark patterns.
+- **Special cases:** accessibility, game platforms and marketplaces.
 
 Shipping to the app stores or to the EU? Say **"store check"** (or "mağaza ve global kontrol") for [in-app account deletion, store privacy labels that match your SDKs, and the GDPR basics](00-universal/store-and-global.md). The full audit runs them too when it detects a Turkish app. The checks and their sources are in [`00-universal/legal-turkey.md`](00-universal/legal-turkey.md). Not legal advice.
 
